@@ -48,15 +48,15 @@ redirect_from:
 <div class="pub-grid">
 
 <div class="pub-card">
-<p class="pub-title">REALM: Retrospective Encoder Alignment for LFP Modeling</p>
-<p class="pub-authors">Peicheng Wu, Zhenyu Bu, <strong>Runze Ma</strong>, Lin Du<sup>†</sup></p>
-<p class="pub-links"><span class="chip chip--venue">Journal of Neural Engineering</span> <span class="chip chip--metric"><span class="lang-en">IF 4.0 · JCR Q2</span><span class="lang-zh">中科院3区 · 影响因子 4.0</span></span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+<p class="pub-title">LiteMedCoT-VL: Parameter-Efficient Adaptation for Medical Visual Question Answering</p>
+<p class="pub-authors"><strong>Runze Ma</strong>, Shunbo Jia, Haonan Lyu, Guo Liu, Caizhi Liao<sup>†</sup></p>
+<p class="pub-links"><span class="chip chip--venue">NLPCC 2026</span> <span class="lang-zh"><span class="chip chip--metric">CCF-C</span></span> <span class="chip">Oral</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v2" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
 </div>
 
 <div class="pub-card">
-<p class="pub-title">LiteMedCoT-VL: Parameter-Efficient Adaptation for Medical Visual Question Answering</p>
-<p class="pub-authors"><strong>Runze Ma</strong>, Shunbo Jia, Haonan Lyu, Guo Liu, Caizhi Liao<sup>†</sup></p>
-<p class="pub-links"><span class="chip chip--venue">NLPCC 2026</span> <span class="chip chip--metric">CCF-C</span> <span class="chip">Oral</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v2" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+<p class="pub-title">REALM: Retrospective Encoder Alignment for LFP Modeling</p>
+<p class="pub-authors">Peicheng Wu, Zhenyu Bu, <strong>Runze Ma</strong>, Lin Du<sup>†</sup></p>
+<p class="pub-links"><span class="chip chip--venue">Journal of Neural Engineering</span> <span class="chip chip--metric"><span class="lang-en">IF 4.0 · JCR Q2</span><span class="lang-zh">中科院3区 · 影响因子 4.0</span></span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
 </div>
 
 <div class="pub-card">
