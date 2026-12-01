@@ -967,3 +967,32 @@ html.js .lang-toggle { display: inline-flex; }
 
 /* the borrowed paragraph rhythm added a bottom margin to every card line */
 .pub-card p { margin-bottom: 0; }
+
+/* ==========================================================================
+   SECTION RULES
+
+   Each section heading sits on a hairline, with a short accent segment at the
+   left that covers it — the reference site's way of drawing a divider without
+   a heavy box.
+   ========================================================================== */
+
+.page__content h1,
+.page__content h2 {
+  position: relative;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.45em;
+  border-bottom: 1px solid var(--border);
+}
+
+.page__content h1::after,
+.page__content h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 44px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--link);
+}
