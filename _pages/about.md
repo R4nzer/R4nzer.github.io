@@ -17,23 +17,23 @@ redirect_from:
 ## <span aria-hidden="true">🔥</span> <span class="lang-en">News</span><span class="lang-zh">最新动态</span>
 <div class="news-scroll" role="region" aria-label="News / 最新动态" tabindex="0" markdown="1">
 
-- <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the IEEE Transactions on Consumer Electronics.</span><span class="lang-zh">一篇论文被 IEEE Transactions on Consumer Electronics 接收。</span></span>
+- <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the IEEE Transactions on Consumer Electronics.</span><span class="lang-zh">一篇论文被 IEEE Transactions on Consumer Electronics 接收。</span><a class="link-icon" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177220373.33750436/v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
-- <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the Journal of Neural Engineering.</span><span class="lang-zh">一篇论文被 Journal of Neural Engineering 接收。</span></span>
+- <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the Journal of Neural Engineering.</span><span class="lang-zh">一篇论文被 Journal of Neural Engineering 接收。</span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
 - <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">💼</span> <span class="lang-en">Joined the Lingang Laboratory as a Research Intern, working on pretrained models for brain signal analysis.</span><span class="lang-zh">加入临港实验室任研究实习生，从事脑信号分析的预训练模型研究。</span></span>
 
 - <span class="date">2026.10</span> <span class="entry"><span aria-hidden="true">🎓</span> <span class="lang-en">Graduated with a Master of Artificial Intelligence from Monash University Malaysia.</span><span class="lang-zh">于莫纳什大学马来西亚分校获得人工智能硕士学位。</span></span>
 
-- <span class="date">2026.08</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted to NLPCC 2026 (Oral).</span><span class="lang-zh">一篇论文被 NLPCC 2026 接收（Oral）。</span></span>
+- <span class="date">2026.08</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted to NLPCC 2026 (Oral).</span><span class="lang-zh">一篇论文被 NLPCC 2026 接收（Oral）。</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
-- <span class="date">2026.03</span> <span class="entry"><span aria-hidden="true">🏆</span> <span class="lang-en">Won National First Place in the 2025 Smart Wearable and Sports Health Technology Challenge.</span><span class="lang-zh">获得 2025 可穿戴与运动健康技术挑战赛全国第一。</span></span>
+- <span class="date">2026.03</span> <span class="entry"><span aria-hidden="true">🏆</span> <span class="lang-en">Won National First Place in the 2025 Smart Wearable and Sports Health Technology Challenge.</span><span class="lang-zh">获得 2025 可穿戴与运动健康技术挑战赛全国第一。</span><a class="link-icon" href="../docs/Smart_Wearable_Challenge_2025.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
 - <span class="date">2025.11</span> <span class="entry"><span aria-hidden="true">💼</span> <span class="lang-en">Joined BioIES Lab at SUAT<a class="link-icon" href="https://www.x-mol.com/groups/liao_caizhi" aria-label="Lab homepage" title="Lab homepage"><i class="fas fa-home" aria-hidden="true"></i></a> as a Research Intern, focusing on multimodal wearable sensing signals.</span><span class="lang-zh">加入深圳理工 BioIES 实验室<a class="link-icon" href="https://www.x-mol.com/groups/liao_caizhi" aria-label="实验室主页" title="实验室主页"><i class="fas fa-home" aria-hidden="true"></i></a>任研究实习生，研究多模态可穿戴感知信号。</span></span>
 
-- <span class="date">2023.08</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted to ICEEM 2023.</span><span class="lang-zh">一篇论文被 ICEEM 2023 接收。</span></span>
+- <span class="date">2023.08</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted to ICEEM 2023.</span><span class="lang-zh">一篇论文被 ICEEM 2023 接收。</span><a class="link-icon" href="https://github.com/percyance/BSECNN-code" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
-- <span class="date">2022.05</span> <span class="entry"><span aria-hidden="true">🏆</span> <span class="lang-en">Won First Prize in the MathorCup College Math Modeling Challenge.</span><span class="lang-zh">获得 MathorCup 高校数学建模挑战赛一等奖。</span></span>
+- <span class="date">2022.05</span> <span class="entry"><span aria-hidden="true">🏆</span> <span class="lang-en">Won First Prize in the MathorCup College Math Modeling Challenge.</span><span class="lang-zh">获得 MathorCup 高校数学建模挑战赛一等奖。</span><a class="link-icon" href="../docs/MathorCup.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
 </div>
 
