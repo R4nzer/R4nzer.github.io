@@ -36,6 +36,8 @@ I am a Research Intern at the Lingang Laboratory, where I develop pretrained mod
 <span class='anchor' id='publications'></span>
 
 ## <span aria-hidden="true">📝</span> Publications
+- Wu, Peicheng, Zhenyu Bu, **Runze Ma**, and Lin Du. "REALM: Retrospective Encoder Alignment for LFP Modeling." *Journal of Neural Engineering*. IOP Publishing, 2026. [Paper Link](https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta)
+
 - Wu, Peicheng, **Runze Ma**, and Teoh Teik Toe. "Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN." *2023 3rd International Conference on Electronic Engineering (ICEEM)*. IEEE, 2023. [Paper Link](https://ieeexplore.ieee.org/abstract/document/10319517)
 
 <span class='anchor' id='work-experience'></span>
