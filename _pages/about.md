@@ -37,9 +37,17 @@ I am a Research Intern at the Lingang Laboratory, where I develop pretrained mod
 
 ## <span aria-hidden="true">📝</span> Publications
 
-<div class="pub-card"><p class="pub-cite">Wu, Peicheng, Zhenyu Bu, <strong>Runze Ma</strong>, and Lin Du. “REALM: Retrospective Encoder Alignment for LFP Modeling.” <em>Journal of Neural Engineering</em>. IOP Publishing, 2026. <a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p><p class="pub-meta"><span class="chip chip--blue">Journal</span></p></div>
+<div class="pub-card">
+<p class="pub-title">REALM: Retrospective Encoder Alignment for LFP Modeling</p>
+<p class="pub-authors">Peicheng Wu, Zhenyu Bu, <strong>Runze Ma</strong>, Lin Du</p>
+<p class="pub-links"><span class="chip chip--blue">Journal of Neural Engineering 2026</span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+</div>
 
-<div class="pub-card"><p class="pub-cite">Wu, Peicheng, <strong>Runze Ma</strong>, and Teoh Teik Toe. “Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN.” <em>2023 3rd International Conference on Electronic Engineering (ICEEM)</em>. IEEE, 2023. <a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p><p class="pub-meta"><span class="chip chip--amber">Conference</span></p></div>
+<div class="pub-card">
+<p class="pub-title">Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN</p>
+<p class="pub-authors">Peicheng Wu, <strong>Runze Ma</strong>, Teoh Teik Toe</p>
+<p class="pub-links"><span class="chip chip--amber">ICEEM 2023</span><a class="link-icon" href="https://github.com/percyance/BSECNN-code" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+</div>
 
 <span class='anchor' id='work-experience'></span>
 

@@ -506,17 +506,43 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
 
 .pub-card p { margin: 0; }
 
-.pub-card .pub-cite {
-  font-size: 1em;
-  line-height: 1.55;
+.pub-card .pub-title {
+  color: var(--text);
+  font-size: 1.02em;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
-.pub-card .pub-meta {
+.pub-card .pub-authors {
+  margin-top: 0.3em;
+  color: var(--text-muted);
+  font-size: 0.95em;
+}
+
+.pub-card .pub-authors strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.pub-card .pub-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4em;
-  margin-top: 0.55em;
+  gap: 0.35em;
+  margin-top: 0.6em;
+}
+
+/* in a card the marks are square targets in the link row, not inline marks */
+.pub-card .pub-links .link-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9em;
+  height: 1.9em;
+  padding: 0;
+  margin-left: 0;
+  border-radius: 6px;
+  font-size: 0.95em;
 }
 
 /* a row's card: logo, the line, and the date on the card's right edge */
