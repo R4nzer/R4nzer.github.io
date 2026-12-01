@@ -54,6 +54,12 @@ redirect_from:
 </div>
 
 <div class="pub-card">
+<p class="pub-title">AEGIS-NET: Exploiting Physio-Kinetic Coupling Via Asymmetric Task-Aware Gating For Unified Biometrics, Activity Sensing, And Health Profiling</p>
+<p class="pub-authors">Haonan Lyu, <strong>Runze Ma</strong>, Shunbo Jia, Muzi Xu, Jiaqi Zhang, Yinlong Du, Tao Luo, Caizhi Liao<sup>&dagger;</sup></p>
+<p class="pub-links"><span class="chip chip--venue">IEEE Transactions on Consumer Electronics</span> <span class="chip chip--metric"><span class="lang-en">IF 9.9 · JCR Q1</span><span class="lang-zh">中科院2区 · 影响因子 9.9</span></span><a class="link-icon" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177220373.33750436/v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+</div>
+
+<div class="pub-card">
 <p class="pub-title">REALM: Retrospective Encoder Alignment for LFP Modeling</p>
 <p class="pub-authors">Peicheng Wu, Zhenyu Bu, <strong>Runze Ma</strong>, Lin Du<sup>†</sup></p>
 <p class="pub-links"><span class="chip chip--venue">Journal of Neural Engineering</span> <span class="chip chip--metric"><span class="lang-en">IF 4.0 · JCR Q2</span><span class="lang-zh">中科院3区 · 影响因子 4.0</span></span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
