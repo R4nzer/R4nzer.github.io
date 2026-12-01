@@ -24,7 +24,7 @@
     root.classList.toggle('zh', zh);
     root.setAttribute('lang', zh ? 'zh-Hans' : 'en');
     /* one page, two titles */
-    document.title = zh ? '\u9a6c\u6da6\u6cfd \u00b7 \u4e2a\u4eba\u4e3b\u9875' : 'Runze Ma - Homepage';
+    document.title = zh ? '\u9a6c\u6da6\u6cfd \u00b7 \u4e2a\u4eba\u4e3b\u9875' : 'Runze Ma \u00b7 Homepage';
     var button = document.querySelector('.lang-toggle');
     if (button) {
       var label = zh ? 'Switch to English' : '切换到中文';
