@@ -52,22 +52,18 @@ I am a Research Intern at the Lingang Laboratory, where I develop pretrained mod
 <span class='anchor' id='work-experience'></span>
 
 ## <span aria-hidden="true">💼</span> Work Experience
-- <span class="entry entry--card"><img class="inline-icon" src="images/lingang.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">Lingang Laboratory - ***Research Intern***</span> <span class="date">2026.11-Present</span></span>
-
-- <span class="entry entry--card"><img class="inline-icon" src="images/LAB.png" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">[BioIES Lab at SUAT<i class="fas fa-home link-icon" aria-hidden="true"></i>](https://www.x-mol.com/groups/liao_caizhi) - ***Research Intern***</span> <span class="date">2025.11-2026.10</span></span>
-
-- <span class="entry entry--card"><span class="icon-slot" aria-hidden="true"></span><span class="entry__text">Kingda Education - ***AI Technical Consultant***</span> <span class="date">2025.10-2026.06</span></span>
-
-- <span class="entry entry--card"><img class="inline-icon" src="images/ANTALYA.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">[Antalya Technology<i class="fas fa-home link-icon" aria-hidden="true"></i>](https://www.linkedin.com/company/antalya-technology) - ***AI Product Operations***</span> <span class="date">2024.03-2026.10</span></span>
-
-- <span class="entry entry--card"><span class="icon-slot" aria-hidden="true"></span><span class="entry__text">Juxin Financial Consulting - ***Finance Intern***</span> <span class="date">2024.11-2025.02</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/lingang.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__line"><span class="entry__role">Research Intern</span><span class="entry__dot" aria-hidden="true">&#183;</span><strong class="entry__org">Lingang Laboratory</strong></span></span> <span class="date">2026.11-Present</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/LAB.png" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__line"><span class="entry__role">Research Intern</span><span class="entry__dot" aria-hidden="true">&#183;</span><a class="entry__org" href="https://www.x-mol.com/groups/liao_caizhi">BioIES Lab at SUAT<i class="fas fa-home link-icon" aria-hidden="true"></i></a></span></span> <span class="date">2025.11-2026.10</span></span>
+- <span class="entry entry--card"><span class="icon-slot" aria-hidden="true"></span><span class="entry__text"><span class="entry__line"><span class="entry__role">AI Technical Consultant</span><span class="entry__dot" aria-hidden="true">&#183;</span><strong class="entry__org">Kingda Education</strong></span></span> <span class="date">2025.10-2026.06</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/ANTALYA.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__line"><span class="entry__role">AI Product Operations</span><span class="entry__dot" aria-hidden="true">&#183;</span><a class="entry__org" href="https://www.linkedin.com/company/antalya-technology">Antalya Technology<i class="fas fa-home link-icon" aria-hidden="true"></i></a></span></span> <span class="date">2024.03-2026.10</span></span>
+- <span class="entry entry--card"><span class="icon-slot" aria-hidden="true"></span><span class="entry__text"><span class="entry__line"><span class="entry__role">Finance Intern</span><span class="entry__dot" aria-hidden="true">&#183;</span><strong class="entry__org">Juxin Financial Consulting</strong></span></span> <span class="date">2024.11-2025.02</span></span>
 
 <span class='anchor' id='education'></span>
 
 ## <span aria-hidden="true">🎓</span> Education
 
-- <span class="entry entry--card"><img class="inline-icon" src="images/monash.png" alt="" width="66" height="80" loading="lazy" decoding="async" /> <span class="entry__text">Monash University Malaysia - ***Master of Artificial Intelligence***</span> <span class="date">2024.07-2026.10</span></span>
-- <span class="entry entry--card"><img class="inline-icon" src="images/hust.png" alt="" width="80" height="62" loading="lazy" decoding="async" /> <span class="entry__text">Huazhong University of Science and Technology - ***B.Eng. in Automation***</span> <span class="date">2020.09-2024.06</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/monash.png" alt="" width="66" height="80" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__org">Monash University Malaysia</span><span class="entry__sub">Master of Artificial Intelligence</span></span> <span class="date">2024.07-2026.10</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/hust.png" alt="" width="80" height="62" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__org">Huazhong University of Science and Technology</span><span class="entry__sub">B.Eng. in Automation</span></span> <span class="date">2020.09-2024.06</span></span>
 
 <span class='anchor' id='certificates-and-awards'></span>
 

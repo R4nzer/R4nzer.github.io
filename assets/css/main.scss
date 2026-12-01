@@ -240,6 +240,7 @@ h1, h2, h3, h4 {
   --link-hover:     light-dark(#{$link-color-hover}, #c3e1ff);
   --link-underline: light-dark(#{rgba($link-color, 0.4)}, #{rgba(#82bef8, 0.4)});
   --chip:           light-dark(#e9edf2, #232930);
+  --ink-strong:     light-dark(#16324f, #cfe0f5);
   --masthead-bg:    light-dark(rgba(255, 255, 255, 0.88), rgba(20, 24, 28, 0.88));
 
   /* cards and chips: one tint per meaning, both schemes */
@@ -365,6 +366,26 @@ body { background-color: var(--surface); color: var(--text); }
   font-size: 0.78em;
   line-height: 1.6;
   white-space: nowrap;
+}
+
+/* narrow: a wrapped "role · org" leaves the dot dangling, so stack the pair
+   the way the degree cards already read: organisation first, role under it */
+@media (max-width: 37.5em) {
+  .entry--card .entry__line {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.05em;
+  }
+
+  .entry--card .entry__dot { display: none; }
+
+  .entry--card .entry__role {
+    order: 2;
+    color: var(--text-muted);
+    font-size: 0.96em;
+  }
+
+  .entry--card .entry__org { order: 1; }
 }
 
 @media (max-width: 37.5em) {
@@ -561,6 +582,54 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
 .entry--card .entry__text {
   flex: 1 1 12em;
   min-width: 0;
+}
+
+/* the text block is one type hierarchy: role, org, (degree) */
+.entry--card .entry__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12em;
+  line-height: 1.45;
+}
+
+.entry--card .entry__line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35em;
+}
+
+.entry--card .entry__role {
+  color: var(--text);
+}
+
+.entry--card .entry__dot {
+  color: var(--text-muted);
+}
+
+.entry--card .entry__org {
+  color: var(--ink-strong);
+  font-weight: 700;
+}
+
+.entry--card a.entry__org {
+  text-decoration: none;
+}
+
+.entry--card a.entry__org:hover,
+.entry--card a.entry__org:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+}
+
+.entry--card .entry__sub {
+  color: var(--text-muted);
+  font-size: 0.96em;
+}
+
+.entry--card .entry__org .link-icon {
+  margin-left: 0.3em;
 }
 
 /* rows without a logo keep the 40px slot so every line still starts on one x */
