@@ -690,3 +690,25 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
   padding: 0;
   border-radius: 999px;
 }
+
+/* ==========================================================================
+   SIDEBAR MARKS
+
+   The profile links carry the same neutral mark as the PDF and repository
+   marks in the content: one colour for the whole set, brand tints dropped,
+   and the link colour only on hover so it still reads as clickable.
+   ========================================================================== */
+
+.social-icons .fa,
+.social-icons .fas,
+.social-icons .far,
+.social-icons .fab { color: var(--text-muted); }
+
+.social-icons a:hover .fa,
+.social-icons a:hover .fas,
+.social-icons a:hover .far,
+.social-icons a:hover .fab { color: var(--link); }
+
+/* the compact icon row on narrow screens is the same set */
+.author__urls_sm a { color: var(--text-muted); }
+.author__urls_sm a:hover { color: var(--link); }
