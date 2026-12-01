@@ -50,13 +50,13 @@ redirect_from:
 <div class="pub-card">
 <p class="pub-title">REALM: Retrospective Encoder Alignment for LFP Modeling</p>
 <p class="pub-authors">Peicheng Wu, Zhenyu Bu, <strong>Runze Ma</strong>, Lin Du</p>
-<p class="pub-links"><span class="chip chip--amber">Journal of Neural Engineering</span> <span class="chip">IF 4.0 · JCR Q2</span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+<p class="pub-links"><span class="chip chip--venue">Journal of Neural Engineering</span> <span class="chip">IF 4.0 · JCR Q2</span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
 </div>
 
 <div class="pub-card">
 <p class="pub-title">Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN</p>
 <p class="pub-authors">Peicheng Wu, <strong>Runze Ma</strong>, Teoh Teik Toe</p>
-<p class="pub-links"><span class="chip chip--amber">ICEEM 2023</span><a class="link-icon" href="https://github.com/percyance/BSECNN-code" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+<p class="pub-links"><span class="chip chip--venue">ICEEM 2023</span><a class="link-icon" href="https://github.com/percyance/BSECNN-code" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
 </div>
 
 </div>

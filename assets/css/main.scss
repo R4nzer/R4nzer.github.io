@@ -252,10 +252,8 @@ h1, h2, h3, h4 {
   --card-shadow-on: 0 4px 14px rgba(16, 24, 40, 0.09);
   --pill-bg:        #eaf0fa;
   --pill-fg:        #3d608f;
-  --blue-bg:        #e7effb;
-  --blue-fg:        #1f4e8f;
-  --amber-bg:       #f7efe3;
-  --amber-fg:       #7b5716;
+  --venue-bg:       #d8e4f0;
+  --venue-fg:       #24486b;
   --green-bg:       #e7f5ee;
   --green-fg:       #1d6b49;
 }
@@ -430,8 +428,9 @@ body { background-color: var(--surface); color: var(--text); }
   color: var(--pill-fg);
 }
 
-.chip--blue { background-color: var(--blue-bg); color: var(--blue-fg); }
-.chip--amber { background-color: var(--amber-bg); color: var(--amber-fg); }
+/* venue tag: a cool greyed navy, so it reads as a label on the record and
+   stays clear of both the green results and the neutral metric chips */
+.chip--venue { background-color: var(--venue-bg); color: var(--venue-fg); }
 .chip--green { background-color: var(--green-bg); color: var(--green-fg); }
 
 /* link marks follow the CV: a file gets the PDF sheet, a website the home mark,
