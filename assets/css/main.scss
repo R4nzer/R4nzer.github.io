@@ -222,46 +222,43 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
-   COLOR SCHEME
+   PALETTE
 
-   light-dark() resolves against the color-scheme of the root, so one set of
-   tokens covers both schemes. The head's <meta name="color-scheme"> carries a
-   manual override and is mapped back to the property below, which keeps the
-   theming in CSS: no JS class, nothing breaks when the script never runs.
+   One scheme, declared once. Nothing below depends on the visitor's system
+   setting, so every component has a single set of colours to keep true; the
+   logos in Education and Work are opaque images with light backgrounds, and a
+   dark scheme would leave them as white plates on a dark card.
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
-  --surface:        light-dark(#ffffff, #14181c);
-  --surface-2:      light-dark(#f2f5f7, #1c2126);
-  --text:           light-dark(#{$text-color}, #d8dde3);
-  --text-muted:     light-dark(#69707a, #97a1ab);
-  --border:         light-dark(#{$border-color}, #2a3037);
-  --link:           light-dark(#{$link-color}, #82bef8);
-  --link-hover:     light-dark(#{$link-color-hover}, #c3e1ff);
-  --link-underline: light-dark(#{rgba($link-color, 0.4)}, #{rgba(#82bef8, 0.4)});
-  --chip:           light-dark(#e9edf2, #232930);
-  --ink-strong:     light-dark(#16324f, #cfe0f5);
-  --masthead-bg:    light-dark(rgba(255, 255, 255, 0.88), rgba(20, 24, 28, 0.88));
+  --surface:        #ffffff;
+  --surface-2:      #f2f5f7;
+  --text:           #{$text-color};
+  --text-muted:     #69707a;
+  --border:         #{$border-color};
+  --link:           #{$link-color};
+  --link-hover:     #{$link-color-hover};
+  --link-underline: #{rgba($link-color, 0.4)};
+  --chip:           #e9edf2;
+  --ink-strong:     #16324f;
+  --masthead-bg:    rgba(255, 255, 255, 0.88);
 
-  /* cards and chips: one tint per meaning, both schemes */
-  --card-bg:        light-dark(#fcfdff, #171c22);
-  --card-border:    light-dark(#e5eaf1, #262e38);
-  --card-shadow:    light-dark(0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 2px rgba(0, 0, 0, 0.4));
-  --card-shadow-on: light-dark(0 4px 14px rgba(16, 24, 40, 0.09), 0 4px 14px rgba(0, 0, 0, 0.5));
-  --pill-bg:        light-dark(#eaf0fa, #1a2331);
-  --pill-fg:        light-dark(#3d608f, #a2bcde);
-  --blue-bg:        light-dark(#e7effb, #1b2a3d);
-  --blue-fg:        light-dark(#1f4e8f, #a8d0ff);
-  --amber-bg:       light-dark(#f7efe3, #2d2413);
-  --amber-fg:       light-dark(#7b5716, #e0bd8b);
-  --green-bg:       light-dark(#e7f5ee, #15302a);
-  --green-fg:       light-dark(#1d6b49, #8fe0b8);
+  /* cards and chips: one tint per meaning */
+  --card-bg:        #fcfdff;
+  --card-border:    #e5eaf1;
+  --card-shadow:    0 1px 2px rgba(16, 24, 40, 0.04);
+  --card-shadow-on: 0 4px 14px rgba(16, 24, 40, 0.09);
+  --pill-bg:        #eaf0fa;
+  --pill-fg:        #3d608f;
+  --blue-bg:        #e7effb;
+  --blue-fg:        #1f4e8f;
+  --amber-bg:       #f7efe3;
+  --amber-fg:       #7b5716;
+  --green-bg:       #e7f5ee;
+  --green-fg:       #1d6b49;
 }
-
-:root:has(> head > meta[name="color-scheme"][content="dark"])  { color-scheme: dark; }
-:root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
 
 html { background-color: var(--surface); }
 body { background-color: var(--surface); color: var(--text); }
@@ -298,7 +295,7 @@ body { background-color: var(--surface); color: var(--text); }
 .hidden-links {
   background-color: var(--surface);
   border-color: var(--border);
-  box-shadow: 0 8px 28px light-dark(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.5));
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
 
   &:before { border-bottom-color: var(--border); }
   &:after { border-bottom-color: var(--surface); }
@@ -408,52 +405,6 @@ body { background-color: var(--surface); color: var(--text); }
   }
 }
 
-/* ==========================================================================
-   THEME TOGGLE
-
-   The icon shows the action, not the current scheme. Marked up in the head
-   script (data-scheme) before first paint and kept in sync by assets/js/theme.js.
-   ========================================================================== */
-
-.theme-toggle {
-  flex: 0 0 auto;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  width: 2.1rem;
-  height: 2.1rem;
-  padding: 0;
-  border: 0;
-  border-radius: 999px;
-  background-color: transparent;
-  color: var(--text-muted);
-  cursor: pointer;
-  -webkit-transition: color 0.15s ease, background-color 0.15s ease;
-          transition: color 0.15s ease, background-color 0.15s ease;
-}
-
-html.js .theme-toggle { display: inline-flex; }
-.theme-toggle:hover { color: var(--text); background-color: var(--surface-2); }
-.theme-toggle:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-
-.theme-toggle__icon { width: 1.1em; height: 1.1em; }
-.theme-toggle__icon--moon { fill: currentColor; }
-
-.theme-toggle__icon--sun {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-}
-
-html[data-scheme="dark"] .theme-toggle__icon--moon,
-html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
-
-/* paper stays paper */
-@media print {
-  :root { color-scheme: light !important; }
-  .theme-toggle { display: none !important; }
-}
 
 /* ==========================================================================
    CARDS AND CHIPS
@@ -668,7 +619,7 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
 
    Below the sidebar breakpoint the profile is a row: avatar and name on one
    line, the icon links on their own line instead of crowding the name. The
-   menu button becomes the same round chip as the theme toggle.
+   menu button becomes the same round chip as the language toggle.
    ========================================================================== */
 
 @media (max-width: 57.8124em) {

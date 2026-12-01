@@ -9,7 +9,6 @@
 (function () {
   var KEY = 'lang';
   var root = document.documentElement;
-  var meta = document.querySelector('meta[name="color-scheme"]');
 
   function stored() {
     var value = null;

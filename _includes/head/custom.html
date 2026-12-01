@@ -6,29 +6,19 @@
 
 <meta name="theme-color" content="#ffffff">
 
-<!-- the system scheme is the default; a manual choice is stored and carried by
-     this meta, which main.scss maps back onto color-scheme (see COLOR SCHEME) -->
-<meta name="color-scheme" content="light dark">
 <script>
+  /* language: both copies are in the DOM, the class decides which one shows.
+     Set before first paint so the page never flashes the other language. */
   (function () {
-    var mode = null;
-    try { mode = localStorage.getItem('color-scheme'); } catch (e) {}
-    if (mode) document.querySelector('meta[name="color-scheme"]').content = mode;
-    var dark = mode ? mode === 'dark'
-                    : window.matchMedia('(prefers-color-scheme: dark)').matches;
-    document.documentElement.setAttribute('data-scheme', dark ? 'dark' : 'light');
-    /* language: both copies are in the DOM, the class decides which one shows */
-    (function () {
-      var zh;
-      try { zh = localStorage.getItem('lang'); } catch (e) {}
-      if (zh === null) {
-        zh = (navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
-      }
-      if (zh === 'zh') {
-        document.documentElement.classList.add('zh');
-        document.documentElement.setAttribute('lang', 'zh-Hans');
-      }
-    })();
+    var zh;
+    try { zh = localStorage.getItem('lang'); } catch (e) {}
+    if (zh === null) {
+      zh = (navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+    }
+    if (zh === 'zh') {
+      document.documentElement.classList.add('zh');
+      document.documentElement.setAttribute('lang', 'zh-Hans');
+    }
   })();
 </script>
 
