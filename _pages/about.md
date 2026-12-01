@@ -27,7 +27,7 @@ I am a Research Intern at the Lingang Laboratory, where I develop pretrained mod
 
 - <span class="date">2026.03</span> <span class="entry"><span aria-hidden="true">🏆</span> Won National First Place in the Wearable Biometrics Track at the 2025 Smart Wearable and Sports Health Technology Challenge.</span>
 
-- <span class="date">2025.11</span> <span class="entry"><span aria-hidden="true">💼</span> Joined [BioIES Lab at SUAT](https://www.x-mol.com/groups/liao_caizhi) as a Research Intern, focusing on multimodal wearable sensing signals.</span>
+- <span class="date">2025.11</span> <span class="entry"><span aria-hidden="true">💼</span> Joined [BioIES Lab at SUAT<i class="fas fa-home link-icon" aria-hidden="true"></i>](https://www.x-mol.com/groups/liao_caizhi) as a Research Intern, focusing on multimodal wearable sensing signals.</span>
 
 - <span class="date">2023.08</span> <span class="entry"><span aria-hidden="true">📝</span> One paper was accepted to ICEEM 2023.</span>
 
@@ -37,20 +37,20 @@ I am a Research Intern at the Lingang Laboratory, where I develop pretrained mod
 
 ## <span aria-hidden="true">📝</span> Publications
 
-<div class="pub-card"><p class="pub-cite">Wu, Peicheng, Zhenyu Bu, <strong>Runze Ma</strong>, and Lin Du. “REALM: Retrospective Encoder Alignment for LFP Modeling.” <em>Journal of Neural Engineering</em>. IOP Publishing, 2026.</p><p class="pub-meta"><span class="chip chip--blue">Journal</span><a class="chip chip--link" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta">Paper Link</a></p></div>
+<div class="pub-card"><p class="pub-cite">Wu, Peicheng, Zhenyu Bu, <strong>Runze Ma</strong>, and Lin Du. “REALM: Retrospective Encoder Alignment for LFP Modeling.” <em>Journal of Neural Engineering</em>. IOP Publishing, 2026. <a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p><p class="pub-meta"><span class="chip chip--blue">Journal</span></p></div>
 
-<div class="pub-card"><p class="pub-cite">Wu, Peicheng, <strong>Runze Ma</strong>, and Teoh Teik Toe. “Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN.” <em>2023 3rd International Conference on Electronic Engineering (ICEEM)</em>. IEEE, 2023.</p><p class="pub-meta"><span class="chip chip--amber">Conference</span><a class="chip chip--link" href="https://ieeexplore.ieee.org/abstract/document/10319517">Paper Link</a></p></div>
+<div class="pub-card"><p class="pub-cite">Wu, Peicheng, <strong>Runze Ma</strong>, and Teoh Teik Toe. “Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN.” <em>2023 3rd International Conference on Electronic Engineering (ICEEM)</em>. IEEE, 2023. <a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p><p class="pub-meta"><span class="chip chip--amber">Conference</span></p></div>
 
 <span class='anchor' id='work-experience'></span>
 
 ## <span aria-hidden="true">💼</span> Work Experience
 - <span class="entry entry--card"><img class="inline-icon" src="images/lingang.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">Lingang Laboratory - ***Research Intern***</span> <span class="date">2026.11-Present</span></span>
 
-- <span class="entry entry--card"><img class="inline-icon" src="images/LAB.png" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">[BioIES Lab at SUAT](https://www.x-mol.com/groups/liao_caizhi) - ***Research Intern***</span> <span class="date">2025.11-2026.10</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/LAB.png" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">[BioIES Lab at SUAT<i class="fas fa-home link-icon" aria-hidden="true"></i>](https://www.x-mol.com/groups/liao_caizhi) - ***Research Intern***</span> <span class="date">2025.11-2026.10</span></span>
 
 - <span class="entry entry--card"><span class="icon-slot" aria-hidden="true"></span><span class="entry__text">Kingda Education - ***AI Technical Consultant***</span> <span class="date">2025.10-2026.06</span></span>
 
-- <span class="entry entry--card"><img class="inline-icon" src="images/ANTALYA.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">[Antalya Technology](https://www.linkedin.com/company/antalya-technology) - ***AI Product Operations***</span> <span class="date">2024.03-2026.10</span></span>
+- <span class="entry entry--card"><img class="inline-icon" src="images/ANTALYA.jpg" alt="" width="80" height="80" loading="lazy" decoding="async" /> <span class="entry__text">[Antalya Technology<i class="fas fa-home link-icon" aria-hidden="true"></i>](https://www.linkedin.com/company/antalya-technology) - ***AI Product Operations***</span> <span class="date">2024.03-2026.10</span></span>
 
 - <span class="entry entry--card"><span class="icon-slot" aria-hidden="true"></span><span class="entry__text">Juxin Financial Consulting - ***Finance Intern***</span> <span class="date">2024.11-2025.02</span></span>
 
@@ -65,10 +65,10 @@ I am a Research Intern at the Lingang Laboratory, where I develop pretrained mod
 
 ## <span aria-hidden="true">🏆</span> Certificates and Awards
 
-- <span class="date">2026.03</span> <span class="entry">[**2025 Smart Wearable and Sports Health Technology Challenge**](../docs/Smart_Wearable_Challenge_2025.pdf) <span class="chip">Wearable Biometrics Track</span> <span class="chip chip--green">National First Place</span></span>
-- <span class="date">2022.09</span> <span class="entry">[**Scholarship for Scientific and Technological Innovation**](../docs/Scholarship_for_Scientific_and_Technological_Innovation.pdf) <span class="chip chip--green">Rank 1/30</span></span>
-- <span class="date">2022.08</span> <span class="entry">[**Certificate of Professional Knowledge Assessment in Mathematical Modeling**](../docs/Mathematical_Modeling.pdf)</span>
-- <span class="date">2022.08</span> <span class="entry">[**Certificate of the University Artificial Intelligence Training Camp**](../docs/ai_training.pdf)</span>
-- <span class="date">2022.05</span> <span class="entry">[**MathorCup College Math Modeling Challenge**](../docs/MathorCup.pdf) <span class="chip chip--green">First Prize</span> <span class="chip">Top 5%</span></span>
-- <span class="date">2022.02</span> <span class="entry">[**Mathematical Contest in Modeling**](../docs/Mathematical_Contest.pdf) <span class="chip chip--green">Honorable Mention</span> <span class="chip">Top 20%</span></span>
-- <span class="date">2021.09</span> <span class="entry">[**Scholarship for Community Engagement**](../docs/Scholarship_for_Community_Engagement.pdf) <span class="chip chip--green">Rank 1/30</span></span>
+- <span class="date">2026.03</span> <span class="entry">[**2025 Smart Wearable and Sports Health Technology Challenge** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/Smart_Wearable_Challenge_2025.pdf) <span class="chip">Wearable Biometrics Track</span> <span class="chip chip--green">National First Place</span></span>
+- <span class="date">2022.09</span> <span class="entry">[**Scholarship for Scientific and Technological Innovation** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/Scholarship_for_Scientific_and_Technological_Innovation.pdf) <span class="chip chip--green">Rank 1/30</span></span>
+- <span class="date">2022.08</span> <span class="entry">[**Certificate of Professional Knowledge Assessment in Mathematical Modeling** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/Mathematical_Modeling.pdf)</span>
+- <span class="date">2022.08</span> <span class="entry">[**Certificate of the University Artificial Intelligence Training Camp** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/ai_training.pdf)</span>
+- <span class="date">2022.05</span> <span class="entry">[**MathorCup College Math Modeling Challenge** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/MathorCup.pdf) <span class="chip chip--green">First Prize</span> <span class="chip">Top 5%</span></span>
+- <span class="date">2022.02</span> <span class="entry">[**Mathematical Contest in Modeling** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/Mathematical_Contest.pdf) <span class="chip chip--green">Honorable Mention</span> <span class="chip">Top 20%</span></span>
+- <span class="date">2021.09</span> <span class="entry">[**Scholarship for Community Engagement** <i class="fas fa-file-pdf link-icon" aria-hidden="true"></i>](../docs/Scholarship_for_Community_Engagement.pdf) <span class="chip chip--green">Rank 1/30</span></span>
