@@ -10,9 +10,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # <span aria-hidden="true">🧑‍💻</span> <span class="lang-en">About Me</span><span class="lang-zh">个人简介</span>
-<div class="panel">
 <p><span class="lang-en">I am a Research Intern at the Lingang Laboratory, where I develop pretrained models for brain signal analysis.</span><span class="lang-zh">我是临港实验室的研究实习生，从事脑信号分析的预训练模型研究。</span></p>
-</div>
 
 <span class='anchor' id='news'></span>
 
@@ -84,9 +82,9 @@ redirect_from:
 
 <div class="award-stack">
 <section class="award-card" aria-labelledby="award-scholarships">
-<h3 class="award-card__title" id="award-scholarships"><span aria-hidden="true">🎓</span> <span class="lang-en">Scholarships</span><span class="lang-zh">奖学金</span></h3>
+<h3 class="award-card__title" id="award-scholarships"><span aria-hidden="true">🏵️</span> <span class="lang-en">Scholarships</span><span class="lang-zh">奖学金</span></h3>
 <ul>
-<li><span class="date">2024.07</span> <span class="entry"><strong><span class="lang-en">Bursary (10%)</span><span class="lang-zh">助学金（10%）</span></strong><span class="award-org"><span class="lang-en">Monash University Malaysia</span><span class="lang-zh">莫纳什大学马来西亚分校</span></span></span></li>
+<li><span class="date">2024.07</span> <span class="entry"><strong><span class="lang-en">Bursary (10%)</span><span class="lang-zh">助学金（10%）</span></strong><span class="award-org"><span class="lang-en">Master of Artificial Intelligence</span><span class="lang-zh">人工智能硕士</span></span></span></li>
 <li><span class="date">2022.09</span> <span class="entry"><strong><span class="lang-en">Scholarship for Scientific and Technological Innovation</span><span class="lang-zh">科技创新奖学金</span></strong><a class="link-icon" href="../docs/Scholarship_for_Scientific_and_Technological_Innovation.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 <li><span class="date">2021.09</span> <span class="entry"><strong><span class="lang-en">Scholarship for Community Engagement</span><span class="lang-zh">社会公益奖学金</span></strong><a class="link-icon" href="../docs/Scholarship_for_Community_Engagement.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 </ul>
