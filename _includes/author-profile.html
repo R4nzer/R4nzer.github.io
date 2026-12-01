@@ -20,9 +20,6 @@
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if author.tagline %}
-        <li><div class="author__tagline"><span class="lang-en">{{ author.tagline }}</span><span class="lang-zh">{{ author.tagline_zh | default: author.tagline }}</span></div></li>
-      {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> <span class="lang-en">{{ author.location }}</span><span class="lang-zh">{{ author.location_zh | default: author.location }}</span></li>
       {% endif %}

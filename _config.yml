@@ -26,8 +26,6 @@ author:
   avatar           : "images/headshot.jpg"
   bio              : "Research Intern @ Lingang Laboratory"
   bio_zh           : "临港实验室 研究实习生"
-  tagline          : "Building models that read the body."
-  tagline_zh       : "让模型读懂身体的信号。"
   location         : "Shanghai"
   location_zh      : "上海"
   employer         :
