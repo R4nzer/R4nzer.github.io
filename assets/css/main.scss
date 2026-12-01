@@ -252,8 +252,10 @@ h1, h2, h3, h4 {
   --card-shadow-on: 0 4px 14px rgba(16, 24, 40, 0.09);
   --pill-bg:        #eaf0fa;
   --pill-fg:        #3d608f;
-  --venue-bg:       #f7efe3;
-  --venue-fg:       #7b5716;
+  --venue-bg:       #e7f5ee;
+  --venue-fg:       #1d6b49;
+  --metric-bg:      #f7efe3;
+  --metric-fg:      #7b5716;
   --green-bg:       #e7f5ee;
   --green-fg:       #1d6b49;
 }
@@ -428,9 +430,10 @@ body { background-color: var(--surface); color: var(--text); }
   color: var(--pill-fg);
 }
 
-/* venue tag: a pale warm amber, so it reads as a label on the record and stays
-   clear of both the green results and the neutral metric chips */
+/* venue tag: green, matching the CV's venue box; the impact-factor chip beside
+   it carries the amber, so the two never read as the same kind of tag */
 .chip--venue { background-color: var(--venue-bg); color: var(--venue-fg); }
+.chip--metric { background-color: var(--metric-bg); color: var(--metric-fg); }
 .chip--green { background-color: var(--green-bg); color: var(--green-fg); }
 
 /* link marks follow the CV: a file gets the PDF sheet, a website the home mark,
