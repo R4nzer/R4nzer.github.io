@@ -17,6 +17,18 @@
     var dark = mode ? mode === 'dark'
                     : window.matchMedia('(prefers-color-scheme: dark)').matches;
     document.documentElement.setAttribute('data-scheme', dark ? 'dark' : 'light');
+    /* language: both copies are in the DOM, the class decides which one shows */
+    (function () {
+      var zh;
+      try { zh = localStorage.getItem('lang'); } catch (e) {}
+      if (zh === null) {
+        zh = (navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+      }
+      if (zh === 'zh') {
+        document.documentElement.classList.add('zh');
+        document.documentElement.setAttribute('lang', 'zh-Hans');
+      }
+    })();
   })();
 </script>
 

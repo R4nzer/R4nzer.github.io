@@ -90,7 +90,9 @@
     var current = ids[0];
     ids.forEach(function (id) {
       var top = document.getElementById(id).getBoundingClientRect().top;
-      if (top - 140 <= 0) current = id;
+      /* the sticky masthead is 53.5px tall; a heading counts as current once
+         it sits just under it, not only when it passes the middle of the view */
+      if (top - 74 <= 0) current = id;
     });
     ids.forEach(function (id) {
       if (id === current) links[id].setAttribute('aria-current', 'true');

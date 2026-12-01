@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Runze Ma (马润泽)"
+title                    : "Runze Ma"
 description              : "Runze Ma — Research Intern at Lingang Laboratory. Pretrained models for brain signals, multimodal wearable sensing, and healthcare AI."
 url                      : "https://r4nzer.github.io"
 repository               : "R4nzer/R4nzer.github.io"
@@ -21,11 +21,15 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Runze Ma (马润泽)"
+  name             : "Runze Ma"
+  name_zh          : "马润泽"
   avatar           : "images/headshot.jpg"
   bio              : "Research Intern @ Lingang Laboratory"
+  bio_zh           : "临港实验室 研究实习生"
   tagline          : "Building models that read the body."
+  tagline_zh       : "让模型读懂身体的信号。"
   location         : "Shanghai"
+  location_zh      : "上海"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=BwXiomYAAAAJ&hl=en"

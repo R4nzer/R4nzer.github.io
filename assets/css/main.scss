@@ -368,24 +368,34 @@ body { background-color: var(--surface); color: var(--text); }
   white-space: nowrap;
 }
 
-/* narrow: a wrapped "role · org" leaves the dot dangling, so stack the pair
-   the way the degree cards already read: organisation first, role under it */
+/* narrow: a wrapped "role · org" leaves the dot dangling, so read the pair the
+   way the degree cards do: organisation first, role under it. The role takes a
+   full row (not a reversed column) so a trailing home mark stays with the name,
+   and the date drops to its own right-aligned row instead of squeezing the text. */
 @media (max-width: 37.5em) {
   .entry--card .entry__line {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.05em;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.05em 0.3em;
   }
+
+  .entry--card .entry__line > .entry__org { order: 1; }
 
   .entry--card .entry__dot { display: none; }
 
   .entry--card .entry__role {
     order: 2;
+    flex-basis: 100%;
     color: var(--text-muted);
     font-size: 0.96em;
   }
 
-  .entry--card .entry__org { order: 1; }
+  .entry--card > .date-row {
+    flex-basis: 100%;
+    margin-top: 0.15em;
+    text-align: right;
+  }
 }
 
 @media (max-width: 37.5em) {
@@ -641,7 +651,7 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
   height: 40px;
 }
 
-.entry--card .date {
+.entry--card .date-row {
   margin-left: auto;
 }
 
@@ -743,3 +753,158 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
   background-color: var(--pill-fg);
   border-radius: 999px;
 }
+
+/* ==========================================================================
+   TWO LANGUAGES
+
+   Both languages live in the DOM and CSS decides which one is shown; the
+   toggle only puts `zh` on <html> (see assets/js/lang.js). No content is
+   fetched at switch time, so nothing flashes or reflows out of order.
+   ========================================================================== */
+
+.lang-zh { display: none !important; }
+html.zh .lang-en { display: none !important; }
+html.zh .lang-zh { display: inline !important; }
+
+/* the CJK faces ride behind the latin stack; latin glyphs stay in the first
+   font, so the English version is unaffected by the Chinese fallbacks */
+body {
+  font-family: -apple-system, "system-ui", Inter, "Segoe UI", "Helvetica Neue", Arial,
+               "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   Type scale, sized after the reference site: 15px body, 1.68 leading in
+   prose, 0.97em list text, 1.45rem section headings, compact 6px tags,
+   0.7rem marks and 72x22 logos.
+   -------------------------------------------------------------------------- */
+
+.page__content p,
+.page__content li,
+.page__content dl { font-size: 1rem; }
+
+.page__content p { line-height: 1.68; margin-bottom: 0.5em; }
+.page__content ul > li { font-size: 0.97rem; line-height: 1.6; margin-bottom: 0.5em; }
+
+.page__content h1,
+.page__content h2 {
+  font-size: 1.45rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-top: 2.4rem;
+  margin-bottom: 0.7rem;
+}
+
+.page__content h1:first-of-type { margin-top: 0.35rem; }
+
+/* record pills: short, squarish, one step below list text */
+.date {
+  padding: 0.08em 0.5em 0.12em;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.chip {
+  padding: 0.1em 0.55em 0.16em;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+/* link marks: small neutral pictograms, like the sample */
+.link-icon {
+  padding: 0.14em 0.3em;
+  border-radius: 6px;
+}
+
+.link-icon i { font-size: 0.72rem; }
+
+/* logos sit in a wide, short slot: 72x22, contain, so every line starts on x */
+.entry--card img.inline-icon {
+  width: 72px;
+  height: 22px;
+  object-fit: contain;
+  border-radius: 0;
+  margin: 0;
+}
+
+.entry--card .icon-slot { width: 72px; }
+
+/* cards: roomier inside, tighter between */
+.pub-card {
+  padding: 0.8em 1.05em;
+  margin-bottom: 0.7em;
+  border-radius: 10px;
+}
+
+.pub-card:last-of-type { margin-bottom: 1.2em; }
+
+.entry--card {
+  padding: 0.65em 0.9em;
+  border-radius: 10px;
+  margin-bottom: 0.5em;
+}
+
+/* nav links: compact text chips with a 6px corner, muted until current */
+.greedy-nav .visible-links > li > a {
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.greedy-nav a[aria-current="true"] { border-radius: 6px; }
+
+/* sidebar: name one step up, links as soft rows */
+.author__name {
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.author__bio { font-size: 0.95rem; line-height: 1.55; }
+.author__tagline { font-size: 0.92rem; }
+
+.author__urls li { margin-bottom: 1px; }
+
+.author__urls li a {
+  padding: 0.2em 0.55em;
+  margin-left: -0.55em;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.author__urls li a:hover { color: var(--text); background-color: var(--surface-2); }
+
+/* --------------------------------------------------------------------------
+   Language toggle
+   -------------------------------------------------------------------------- */
+
+.lang-toggle {
+  flex: 0 0 auto;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.6rem;
+  height: 2.1rem;
+  padding: 0 0.5em;
+  border: 0;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  -webkit-transition: color 0.15s ease, background-color 0.15s ease;
+          transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+html.js .lang-toggle { display: inline-flex; }
+.lang-toggle:hover { color: var(--text); background-color: var(--surface-2); }
+.lang-toggle:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+@media print { .lang-toggle { display: none !important; } }
