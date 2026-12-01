@@ -25,7 +25,7 @@ redirect_from:
 
 - <span class="date">2026.10</span> <span class="entry"><span aria-hidden="true">🎓</span> <span class="lang-en">Graduated with a Master of Artificial Intelligence from Monash University Malaysia.</span><span class="lang-zh">于莫纳什大学马来西亚分校获得人工智能硕士学位。</span></span>
 
-- <span class="date">2026.08</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted to NLPCC 2026 (Oral).</span><span class="lang-zh">一篇论文被 NLPCC 2026 接收（Oral）。</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
+- <span class="date">2026.08</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted to NLPCC 2026 (Oral).</span><span class="lang-zh">一篇论文被 NLPCC 2026 接收（Oral）。</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v2" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
 - <span class="date">2026.03</span> <span class="entry"><span aria-hidden="true">🏆</span> <span class="lang-en">Won National First Place in the 2025 Smart Wearable and Sports Health Technology Challenge.</span><span class="lang-zh">获得 2025 可穿戴与运动健康技术挑战赛全国第一。</span><a class="link-icon" href="../docs/Smart_Wearable_Challenge_2025.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
@@ -56,7 +56,7 @@ redirect_from:
 <div class="pub-card">
 <p class="pub-title">LiteMedCoT-VL: Parameter-Efficient Adaptation for Medical Visual Question Answering</p>
 <p class="pub-authors"><strong>Runze Ma</strong>, Shunbo Jia, Haonan Lyu, Guo Liu, Caizhi Liao<sup>†</sup></p>
-<p class="pub-links"><span class="chip chip--venue">NLPCC 2026</span> <span class="chip chip--metric">CCF-C</span> <span class="chip">Oral</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+<p class="pub-links"><span class="chip chip--venue">NLPCC 2026</span> <span class="chip chip--metric">CCF-C</span> <span class="chip">Oral</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v2" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
 </div>
 
 <div class="pub-card">
