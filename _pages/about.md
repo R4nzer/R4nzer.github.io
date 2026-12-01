@@ -54,6 +54,12 @@ redirect_from:
 </div>
 
 <div class="pub-card">
+<p class="pub-title">LiteMedCoT-VL: Parameter-Efficient Adaptation for Medical Visual Question Answering</p>
+<p class="pub-authors"><strong>Runze Ma</strong>, Shunbo Jia, Haonan Lyu, Guo Liu, Caizhi Liao<sup>†</sup></p>
+<p class="pub-links"><span class="chip chip--venue">NLPCC 2026</span> <span class="chip chip--metric">CCF-C</span> <span class="chip">Oral</span><a class="link-icon" href="https://github.com/R4nzer/LiteMedCoT-VL" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://arxiv.org/abs/2605.09384v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
+</div>
+
+<div class="pub-card">
 <p class="pub-title">Stacking-Enhanced Bagging Ensemble Learning for Breast Cancer Classification with CNN</p>
 <p class="pub-authors">Peicheng Wu, <strong>Runze Ma</strong>, Teoh Teik Toe<sup>†</sup></p>
 <p class="pub-links"><span class="chip chip--venue">ICEEM 2023</span><a class="link-icon" href="https://github.com/percyance/BSECNN-code" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
