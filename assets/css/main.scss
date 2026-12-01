@@ -1027,3 +1027,63 @@ html.js .lang-toggle { display: inline-flex; }
   padding: 0.4em 0.55em 0.35em 1.05em;
   scrollbar-gutter: stable;
 }
+
+/* ==========================================================================
+   AWARD CARDS
+
+   Certificates and awards are three families: scholarships, competition
+   results and certificates. One flat list makes them read as one long column
+   of "things won"; one card per family lets a reader stop at the group they
+   care about. Rows keep the record grid from above, so dates and titles stay
+   on the same lines as every other section.
+   ========================================================================== */
+
+.award-stack {
+  display: grid;
+  gap: 0.7em;
+  margin-bottom: 1.4em;
+}
+
+.award-card {
+  padding: 0.5em 1.05em 0.55em;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  background-color: var(--card-bg);
+  box-shadow: var(--card-shadow);
+}
+
+/* the family name reads as a sub-heading: bold, small, on its own hairline */
+.award-card__title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.42em;
+  margin: 0 0 0.5em;
+  padding-bottom: 0.34em;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95em;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.005em;
+}
+
+.award-card ul { margin-bottom: 0; }
+
+.award-card ul > li { margin-bottom: 0.38em; }
+
+.award-card ul > li:last-child { margin-bottom: 0; }
+
+/* narrow: the date drops above its own row, so the gap inside a row is small;
+   widen the gap between rows instead or the next date reads as part of the
+   previous entry */
+@media (max-width: 37.5em) {
+  .award-card ul > li { margin-bottom: 0.6em; }
+  .award-card ul > li:last-child { margin-bottom: 0; }
+}
+
+/* the granting institution is only printed where the award name does not
+   already name it, so it stays muted rather than competing with the title */
+.award-org {
+  margin-left: 0.45em;
+  color: var(--text-muted);
+  font-weight: 500;
+}
