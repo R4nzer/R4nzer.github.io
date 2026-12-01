@@ -941,3 +941,29 @@ html.js .lang-toggle { display: inline-flex; }
 .pub-card .pub-title { line-height: 1.35; }
 .pub-card .pub-authors { margin-top: 0.15em; }
 .pub-card .pub-links { margin-top: 0.35em; }
+
+/* the card is still a touch tall: trim padding, line gaps and the mark box,
+   keeping the one-per-row measure */
+.pub-grid { gap: 0.55em; }
+.pub-grid .pub-card { padding: 0.4em 0.9em; }
+.pub-card .pub-title { line-height: 1.28; }
+.pub-card .pub-authors { margin-top: 0.08em; }
+.pub-card .pub-links { margin-top: 0.26em; }
+.pub-card .pub-links .link-icon {
+  width: 1.7em;
+  height: 1.7em;
+}
+
+/* one more notch down: line-heights were doing the work, not the padding */
+.pub-grid { gap: 0.45em; }
+.pub-grid .pub-card { padding: 0.35em 0.85em; }
+.pub-card .pub-title { line-height: 1.22; }
+.pub-card .pub-authors { margin-top: 0; line-height: 1.45; }
+.pub-card .pub-links { margin-top: 0.18em; }
+.pub-card .pub-links .link-icon {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+/* the borrowed paragraph rhythm added a bottom margin to every card line */
+.pub-card p { margin-bottom: 0; }
