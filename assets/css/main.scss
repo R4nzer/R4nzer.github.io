@@ -241,6 +241,20 @@ h1, h2, h3, h4 {
   --link-underline: light-dark(#{rgba($link-color, 0.4)}, #{rgba(#82bef8, 0.4)});
   --chip:           light-dark(#e9edf2, #232930);
   --masthead-bg:    light-dark(rgba(255, 255, 255, 0.88), rgba(20, 24, 28, 0.88));
+
+  /* cards and chips: one tint per meaning, both schemes */
+  --card-bg:        light-dark(#fcfdff, #171c22);
+  --card-border:    light-dark(#e5eaf1, #262e38);
+  --card-shadow:    light-dark(0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 2px rgba(0, 0, 0, 0.4));
+  --card-shadow-on: light-dark(0 4px 14px rgba(16, 24, 40, 0.09), 0 4px 14px rgba(0, 0, 0, 0.5));
+  --pill-bg:        light-dark(#eaf0fa, #1a2331);
+  --pill-fg:        light-dark(#3d608f, #a2bcde);
+  --blue-bg:        light-dark(#e7effb, #1b2a3d);
+  --blue-fg:        light-dark(#1f4e8f, #a8d0ff);
+  --amber-bg:       light-dark(#fdf3e2, #32270f);
+  --amber-fg:       light-dark(#8a5c12, #f0c98d);
+  --green-bg:       light-dark(#e7f5ee, #15302a);
+  --green-fg:       light-dark(#1d6b49, #8fe0b8);
 }
 
 :root:has(> head > meta[name="color-scheme"][content="dark"])  { color-scheme: dark; }
@@ -328,7 +342,7 @@ body { background-color: var(--surface); color: var(--text); }
 .page__content ul > li:has(> .date),
 .page__content ul > li > p:has(> .date) {
   display: grid;
-  grid-template-columns: 8.8em minmax(0, 1fr);
+  grid-template-columns: 6.4em minmax(0, 1fr);
   column-gap: 0.9em;
   align-items: center;
 }
@@ -340,8 +354,16 @@ body { background-color: var(--surface); color: var(--text); }
 }
 
 .page__content ul > li:has(> .date) > .date,
-.page__content ul > li > p > .date {
-  color: var(--text-muted);
+.page__content ul > li > p > .date,
+.page__content .date {
+  display: inline-block;
+  justify-self: start;
+  padding: 0.02em 0.5em 0.08em;
+  border-radius: 999px;
+  background-color: var(--pill-bg);
+  color: var(--pill-fg);
+  font-size: 0.78em;
+  line-height: 1.6;
   white-space: nowrap;
 }
 
@@ -398,6 +420,113 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
 @media print {
   :root { color-scheme: light !important; }
   .theme-toggle { display: none !important; }
+}
+
+/* ==========================================================================
+   CARDS AND CHIPS
+
+   One card equals one record that carries metadata (a paper, a position, a
+   degree); one chip equals one tag on it (type, prize, rank). Tints are named
+   after meaning, not color, so a chip keeps its role in either scheme.
+   ========================================================================== */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  padding: 0.06em 0.55em 0.12em;
+  border-radius: 999px;
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  vertical-align: 0.08em;
+}
+
+.chip--blue { background-color: var(--blue-bg); color: var(--blue-fg); }
+.chip--amber { background-color: var(--amber-bg); color: var(--amber-fg); }
+.chip--green { background-color: var(--green-bg); color: var(--green-fg); }
+
+.page__content a.chip--link {
+  border: 1px solid var(--card-border);
+  color: var(--link);
+  text-decoration: none;
+  -webkit-transition: border-color 0.15s ease, background-color 0.15s ease;
+          transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.page__content a.chip--link:hover {
+  border-color: var(--link);
+  color: var(--link);
+  background-color: var(--surface-2);
+}
+
+.pub-card,
+.entry--card {
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background-color: var(--card-bg);
+  box-shadow: var(--card-shadow);
+  -webkit-transition: border-color 0.15s ease, box-shadow 0.15s ease;
+          transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pub-card:hover,
+.entry--card:hover {
+  border-color: var(--pill-fg);
+  box-shadow: var(--card-shadow-on);
+}
+
+.pub-card {
+  padding: 0.9em 1.05em;
+  margin-bottom: 0.85em;
+}
+
+.pub-card:last-of-type { margin-bottom: 1.4em; }
+
+.pub-card p { margin: 0; }
+
+.pub-card .pub-cite {
+  font-size: 1em;
+  line-height: 1.55;
+}
+
+.pub-card .pub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em;
+  margin-top: 0.55em;
+}
+
+/* a row's card: logo, the line, and the date on the card's right edge */
+.entry--card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0.5em 0.75em;
+}
+
+.entry--card img.inline-icon {
+  flex: 0 0 auto;
+}
+
+.entry--card .entry__text {
+  flex: 1 1 12em;
+  min-width: 0;
+}
+
+/* rows without a logo keep the 40px slot so every line still starts on one x */
+.entry--card .icon-slot {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+}
+
+.entry--card .date {
+  margin-left: auto;
 }
 
 /* ==========================================================================
