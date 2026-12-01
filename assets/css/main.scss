@@ -1079,11 +1079,3 @@ html.js .lang-toggle { display: inline-flex; }
   .award-card ul > li { margin-bottom: 0.6em; }
   .award-card ul > li:last-child { margin-bottom: 0; }
 }
-
-/* the granting institution is only printed where the award name does not
-   already name it, so it stays muted rather than competing with the title */
-.award-org {
-  margin-left: 0.45em;
-  color: var(--text-muted);
-  font-weight: 500;
-}

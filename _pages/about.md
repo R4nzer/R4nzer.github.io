@@ -84,7 +84,7 @@ redirect_from:
 <section class="award-card" aria-labelledby="award-scholarships">
 <h3 class="award-card__title" id="award-scholarships"><span aria-hidden="true">🏵️</span> <span class="lang-en">Scholarships</span><span class="lang-zh">奖学金</span></h3>
 <ul>
-<li><span class="date">2024.07</span> <span class="entry"><strong><span class="lang-en">Bursary (10%)</span><span class="lang-zh">助学金（10%）</span></strong><span class="award-org"><span class="lang-en">Master of Artificial Intelligence</span><span class="lang-zh">人工智能硕士</span></span></span></li>
+<li><span class="date">2024.07</span> <span class="entry"><strong><span class="lang-en">10% Bursary</span><span class="lang-zh">10% 助学金</span></strong></span></li>
 <li><span class="date">2022.09</span> <span class="entry"><strong><span class="lang-en">Scholarship for Scientific and Technological Innovation</span><span class="lang-zh">科技创新奖学金</span></strong><a class="link-icon" href="../docs/Scholarship_for_Scientific_and_Technological_Innovation.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 <li><span class="date">2021.09</span> <span class="entry"><strong><span class="lang-en">Scholarship for Community Engagement</span><span class="lang-zh">社会公益奖学金</span></strong><a class="link-icon" href="../docs/Scholarship_for_Community_Engagement.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 </ul>
@@ -100,7 +100,7 @@ redirect_from:
 <section class="award-card" aria-labelledby="award-certificates">
 <h3 class="award-card__title" id="award-certificates"><span aria-hidden="true">📜</span> <span class="lang-en">Certificates</span><span class="lang-zh">证书</span></h3>
 <ul>
-<li><span class="date">2023.07</span> <span class="entry"><strong><span class="lang-en">Summer Ethics of Artificial Intelligence Program</span><span class="lang-zh">人工智能伦理暑期项目</span></strong><span class="award-org"><span class="lang-en">North Carolina State University</span><span class="lang-zh">北卡罗来纳州立大学</span></span><a class="link-icon" href="../docs/AI_Ethics.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
+<li><span class="date">2023.07</span> <span class="entry"><strong><span class="lang-en">North Carolina State University Summer Ethics of Artificial Intelligence Program</span><span class="lang-zh">北卡罗来纳州立大学人工智能伦理暑期项目</span></strong><a class="link-icon" href="../docs/AI_Ethics.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 <li><span class="date">2022.08</span> <span class="entry"><strong><span class="lang-en">Certificate of Professional Knowledge Assessment in Mathematical Modeling</span><span class="lang-zh">工业和信息化人才数学建模专业知识测评证书</span></strong><a class="link-icon" href="../docs/Mathematical_Modeling.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 <li><span class="date">2022.08</span> <span class="entry"><strong><span class="lang-en">Certificate of the University Artificial Intelligence Training Camp</span><span class="lang-zh">高校人工智能训练营证书</span></strong><a class="link-icon" href="../docs/ai_training.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 </ul>
