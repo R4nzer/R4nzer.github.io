@@ -255,6 +255,8 @@ h1, h2, h3, h4 {
   --venue-bg:       #e7f5ee;
   --venue-fg:       #1d6b49;
   --metric-bg:      #f7efe3;
+  --status-bg:      #eef0f1;
+  --status-fg:      #4e5862;
   --metric-fg:      #7b5716;
   --green-bg:       #e7f5ee;
   --green-fg:       #1d6b49;
@@ -435,6 +437,8 @@ body { background-color: var(--surface); color: var(--text); }
 .chip--venue { background-color: var(--venue-bg); color: var(--venue-fg); }
 .chip--metric { background-color: var(--metric-bg); color: var(--metric-fg); }
 .chip--green { background-color: var(--green-bg); color: var(--green-fg); }
+/* status tag (Oral, under review): the CV's slate box, flattened to a fill */
+.chip--status { background-color: var(--status-bg); color: var(--status-fg); }
 
 /* link marks follow the CV: a file gets the PDF sheet, a website the home mark,
    both small and neutral so the words keep the weight of the line */
