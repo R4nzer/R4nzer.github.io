@@ -490,6 +490,21 @@ body { background-color: var(--surface); color: var(--text); }
 
 .pub-card:last-of-type { margin-bottom: 1.4em; }
 
+/* footnote marks in an author line need their meaning on the same screen; the
+   note sits under the section heading, muted so it never competes with a card */
+.pub-note {
+  margin: 0 0 0.8em;
+  color: var(--text-muted);
+  font-size: 0.84em;
+  line-height: 1.5;
+}
+
+.pub-note__mark {
+  margin-right: 0.3em;
+  font-weight: 700;
+  color: var(--text);
+}
+
 .pub-card p { margin: 0; }
 
 .pub-card .pub-title {

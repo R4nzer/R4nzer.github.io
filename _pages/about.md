@@ -43,6 +43,8 @@ redirect_from:
 
 ## <span aria-hidden="true">📝</span> <span class="lang-en">Publications</span><span class="lang-zh">论文发表</span>
 
+<p class="pub-note"><span class="lang-en"><span class="pub-note__mark">*</span> denotes equal contribution.</span><span class="lang-zh"><span class="pub-note__mark">*</span> 表示共同第一作者。</span></p>
+
 <div class="pub-grid">
 
 <div class="pub-card">
