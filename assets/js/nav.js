@@ -65,3 +65,44 @@
     init();
   }
 })();
+
+/*
+ * Current-section highlight: the masthead is sticky, so the nav can show where
+ * the reader is. One link per section id; the section in view gets aria-current.
+ */
+(function () {
+  var links = {};
+  Array.prototype.forEach.call(
+    document.querySelectorAll('.greedy-nav a[href*="#"]'),
+    function (link) {
+      var id = link.getAttribute('href').split('#')[1];
+      if (id && !links[id] && document.getElementById(id)) links[id] = link;
+    }
+  );
+
+  var ids = Object.keys(links);
+  if (!ids.length) return;
+
+  var frame = 0;
+
+  function update() {
+    frame = 0;
+    var current = ids[0];
+    ids.forEach(function (id) {
+      var top = document.getElementById(id).getBoundingClientRect().top;
+      if (top - 140 <= 0) current = id;
+    });
+    ids.forEach(function (id) {
+      if (id === current) links[id].setAttribute('aria-current', 'true');
+      else links[id].removeAttribute('aria-current');
+    });
+  }
+
+  function schedule() {
+    if (!frame) frame = window.requestAnimationFrame(update);
+  }
+
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  update();
+})();

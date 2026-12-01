@@ -218,3 +218,232 @@ h1, h2, h3, h4 {
 .nav-collapsed .greedy-nav .hidden-links a {
   display: block;
 }
+
+/* ==========================================================================
+   COLOR SCHEME
+
+   light-dark() resolves against the color-scheme of the root, so one set of
+   tokens covers both schemes. The head's <meta name="color-scheme"> carries a
+   manual override and is mapped back to the property below, which keeps the
+   theming in CSS: no JS class, nothing breaks when the script never runs.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  --surface:        light-dark(#ffffff, #14181c);
+  --surface-2:      light-dark(#f2f5f7, #1c2126);
+  --text:           light-dark(#{$text-color}, #d8dde3);
+  --text-muted:     light-dark(#69707a, #97a1ab);
+  --border:         light-dark(#{$border-color}, #2a3037);
+  --link:           light-dark(#{$link-color}, #82bef8);
+  --link-hover:     light-dark(#{$link-color-hover}, #c3e1ff);
+  --link-underline: light-dark(#{rgba($link-color, 0.4)}, #{rgba(#82bef8, 0.4)});
+  --chip:           light-dark(#e9edf2, #232930);
+  --masthead-bg:    light-dark(rgba(255, 255, 255, 0.88), rgba(20, 24, 28, 0.88));
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"])  { color-scheme: dark; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+
+html { background-color: var(--surface); }
+body { background-color: var(--surface); color: var(--text); }
+
+/* the masthead is sticky: let content pass underneath a translucent pane */
+.masthead {
+  background-color: var(--masthead-bg);
+  border-bottom-color: var(--border);
+  -webkit-backdrop-filter: saturate(1.7) blur(10px);
+          backdrop-filter: saturate(1.7) blur(10px);
+}
+
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.masthead__menu > .greedy-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.greedy-nav { background-color: transparent; }
+.greedy-nav a { color: var(--text); }
+.greedy-nav a:hover { color: var(--link); background-color: var(--surface-2); }
+.greedy-nav button { background-color: var(--chip); }
+.greedy-nav button:focus-visible { outline-color: var(--link); }
+
+.navicon,
+.navicon:before,
+.navicon:after { background-color: var(--text); }
+
+.hidden-links {
+  background-color: var(--surface);
+  border-color: var(--border);
+  box-shadow: 0 8px 28px light-dark(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.5));
+
+  &:before { border-bottom-color: var(--border); }
+  &:after { border-bottom-color: var(--surface); }
+
+  a:hover { color: var(--text); background-color: var(--surface-2); }
+}
+
+.page__content a { color: var(--link); text-decoration-color: var(--link-underline); }
+.page__content a:hover { color: var(--link-hover); }
+
+.author__tagline { color: var(--text-muted); }
+.author__avatar img { border-color: var(--border); }
+
+/* nav reads as one control with a state: the section in view gets a chip */
+.greedy-nav .visible-links > li > a {
+  margin: 0 0.15rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+}
+
+.greedy-nav a[aria-current="true"] {
+  background-color: var(--chip);
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   RECORD ROWS
+
+   News, experience, education and awards are records, not prose: the date sits
+   in its own column so every entry starts at the same x, and the rows align
+   with the section headings instead of being indented by a marker.
+   ========================================================================== */
+
+.page__content ul {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.page__content ul > li { margin-bottom: 0.6em; }
+
+/* kramdown wraps loose list items in <p>, so the grid lives on whichever
+   element actually holds the date and the entry, and either shape works */
+.page__content ul > li:has(> .date),
+.page__content ul > li > p:has(> .date) {
+  display: grid;
+  grid-template-columns: 8.8em minmax(0, 1fr);
+  column-gap: 0.9em;
+  align-items: center;
+}
+
+.page__content ul > li:has(.date) { list-style: none; }
+
+.page__content ul > li > p:has(> .date) {
+  margin-bottom: 0;
+}
+
+.page__content ul > li:has(> .date) > .date,
+.page__content ul > li > p > .date {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+@media (max-width: 37.5em) {
+  .page__content ul > li:has(> .date),
+  .page__content ul > li > p:has(> .date) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.1em;
+  }
+}
+
+/* ==========================================================================
+   THEME TOGGLE
+
+   The icon shows the action, not the current scheme. Marked up in the head
+   script (data-scheme) before first paint and kept in sync by assets/js/theme.js.
+   ========================================================================== */
+
+.theme-toggle {
+  flex: 0 0 auto;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  -webkit-transition: color 0.15s ease, background-color 0.15s ease;
+          transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+html.js .theme-toggle { display: inline-flex; }
+.theme-toggle:hover { color: var(--text); background-color: var(--surface-2); }
+.theme-toggle:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+.theme-toggle__icon { width: 1.1em; height: 1.1em; }
+.theme-toggle__icon--moon { fill: currentColor; }
+
+.theme-toggle__icon--sun {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+html[data-scheme="dark"] .theme-toggle__icon--moon,
+html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
+
+/* paper stays paper */
+@media print {
+  :root { color-scheme: light !important; }
+  .theme-toggle { display: none !important; }
+}
+
+/* ==========================================================================
+   NARROW SCREENS
+
+   Below the sidebar breakpoint the profile is a row: avatar and name on one
+   line, the icon links on their own line instead of crowding the name. The
+   menu button becomes the same round chip as the theme toggle.
+   ========================================================================== */
+
+@media (max-width: 57.8124em) {
+  .profile_box {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .author__urls-wrapper {
+    flex: 1 0 100%;
+    display: block;
+    margin-top: 0.4em;
+  }
+}
+
+/* the full link list is already visible here, so the icon row would repeat it */
+@media (min-width: 57.8125em) {
+  .author__urls_sm { display: none; }
+}
+
+@media (max-width: 57.8124em) {
+  .author__urls_sm {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.15em 0.55em;
+    padding: 0;
+    font-size: 1.35em;
+    line-height: 1.6;
+  }
+}
+
+.nav-collapsed .greedy-nav button {
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+  height: 2.1rem;
+  width: 2.1rem;
+  padding: 0;
+  border-radius: 999px;
+}
