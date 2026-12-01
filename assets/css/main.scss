@@ -138,6 +138,8 @@ img.inline-icon {
 .masthead__inner-wrap {
   padding-left: max(1em, 20px);
   padding-right: max(1em, 20px);
+  /* a wider canvas: the sidebar keeps its measure, the reading column gets the rest */
+  max-width: 1400px;
 }
 
 /* the portrait is a plain circle: no ring, no outline */
@@ -596,6 +598,12 @@ html[data-scheme="light"] .theme-toggle__icon--sun { display: none; }
   min-width: 0;
 }
 
+/* both halves of the line are bold: the position and the organisation */
+.entry--card .entry__role {
+  color: var(--text);
+  font-weight: 700;
+}
+
 /* the text block is one type hierarchy: role, org, (degree) */
 .entry--card .entry__text {
   display: flex;
@@ -921,8 +929,15 @@ html.js .lang-toggle { display: inline-flex; }
   margin-bottom: 0;
 }
 
-@media (min-width: 62em) {
-  .pub-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+/* the card is measured by height, not width: one per row, tighter inside */
+.pub-grid {
+  grid-template-columns: minmax(0, 1fr);
 }
+
+.pub-grid .pub-card {
+  padding: 0.55em 0.95em;
+}
+
+.pub-card .pub-title { line-height: 1.35; }
+.pub-card .pub-authors { margin-top: 0.15em; }
+.pub-card .pub-links { margin-top: 0.35em; }
