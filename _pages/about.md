@@ -102,6 +102,7 @@ redirect_from:
 <section class="award-card" aria-labelledby="award-certificates">
 <h3 class="award-card__title" id="award-certificates"><span aria-hidden="true">📜</span> <span class="lang-en">Certificates</span><span class="lang-zh">证书</span></h3>
 <ul>
+<li><span class="date">2023.07</span> <span class="entry"><strong><span class="lang-en">Summer Ethics of Artificial Intelligence Program</span><span class="lang-zh">人工智能伦理暑期项目</span></strong><span class="award-org"><span class="lang-en">North Carolina State University</span><span class="lang-zh">北卡罗来纳州立大学</span></span><a class="link-icon" href="../docs/AI_Ethics.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 <li><span class="date">2022.08</span> <span class="entry"><strong><span class="lang-en">Certificate of Professional Knowledge Assessment in Mathematical Modeling</span><span class="lang-zh">工业和信息化人才数学建模专业知识测评证书</span></strong><a class="link-icon" href="../docs/Mathematical_Modeling.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 <li><span class="date">2022.08</span> <span class="entry"><strong><span class="lang-en">Certificate of the University Artificial Intelligence Training Camp</span><span class="lang-zh">高校人工智能训练营证书</span></strong><a class="link-icon" href="../docs/ai_training.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span></li>
 </ul>
