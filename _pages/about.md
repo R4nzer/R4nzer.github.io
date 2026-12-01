@@ -86,7 +86,7 @@ redirect_from:
 
 <span class='anchor' id='certificates-and-awards'></span>
 
-## <span aria-hidden="true">🏆</span> <span class="lang-en">Certificates and Awards</span><span class="lang-zh">证书与奖项</span>
+## <span aria-hidden="true">🏆</span> <span class="lang-en">Awards and Certificates</span><span class="lang-zh">奖项与证书</span>
 
 <div class="award-stack">
 <section class="award-card" aria-labelledby="award-scholarships">

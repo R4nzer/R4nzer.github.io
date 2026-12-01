@@ -20,6 +20,6 @@ main:
     title_zh: "教育经历"
     url: "/#education"
 
-  - title: "Certificates and Awards"
-    title_zh: "证书与奖项"
+  - title: "Awards and Certificates"
+    title_zh: "奖项与证书"
     url: "/#certificates-and-awards"
