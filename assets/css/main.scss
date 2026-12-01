@@ -996,3 +996,34 @@ html.js .lang-toggle { display: inline-flex; }
   border-radius: 2px;
   background-color: var(--link);
 }
+
+/* ==========================================================================
+   SECTION PANELS
+
+   About Me, News and The Awards are one-line records each: a card per row
+   would turn them into a dense grid of boxes, so the whole section reads as a
+   single panel instead and keeps the same surface as the item cards below.
+   ========================================================================== */
+
+.panel {
+  padding: 0.75em 1.05em;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  background-color: var(--card-bg);
+  box-shadow: var(--card-shadow);
+}
+
+.panel > :first-child { margin-top: 0; }
+.panel > :last-child { margin-bottom: 0; }
+
+.panel p { margin-bottom: 0; }
+
+.panel ul { margin-bottom: 0; }
+
+.panel ul > li:last-child { margin-bottom: 0; }
+
+/* the news panel is a scroll viewport: keep the bar inside the rounded corner */
+.news-scroll.panel {
+  padding: 0.4em 0.55em 0.35em 1.05em;
+  scrollbar-gutter: stable;
+}

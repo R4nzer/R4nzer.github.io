@@ -10,12 +10,14 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # <span aria-hidden="true">🧑‍💻</span> <span class="lang-en">About Me</span><span class="lang-zh">个人简介</span>
-<span class="lang-en">I am a Research Intern at the Lingang Laboratory, where I develop pretrained models for brain signal analysis.</span><span class="lang-zh">我是临港实验室的研究实习生，从事脑信号分析的预训练模型研究。</span>
+<div class="panel">
+<p><span class="lang-en">I am a Research Intern at the Lingang Laboratory, where I develop pretrained models for brain signal analysis.</span><span class="lang-zh">我是临港实验室的研究实习生，从事脑信号分析的预训练模型研究。</span></p>
+</div>
 
 <span class='anchor' id='news'></span>
 
 ## <span aria-hidden="true">🔥</span> <span class="lang-en">News</span><span class="lang-zh">最新动态</span>
-<div class="news-scroll" role="region" aria-label="News / 最新动态" tabindex="0" markdown="1">
+<div class="news-scroll panel" role="region" aria-label="News / 最新动态" tabindex="0" markdown="1">
 
 - <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the IEEE Transactions on Consumer Electronics.</span><span class="lang-zh">一篇论文被 IEEE Transactions on Consumer Electronics 接收。</span><a class="link-icon" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177220373.33750436/v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
@@ -80,6 +82,8 @@ redirect_from:
 
 ## <span aria-hidden="true">🏆</span> <span class="lang-en">Certificates and Awards</span><span class="lang-zh">证书与奖项</span>
 
+<div class="panel" markdown="1">
+
 - <span class="date">2026.03</span> <span class="entry">**<span class="lang-en">2025 Smart Wearable and Sports Health Technology Challenge</span><span class="lang-zh">2025 可穿戴与运动健康技术挑战赛</span>**<a class="link-icon" href="../docs/Smart_Wearable_Challenge_2025.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a> <span class="chip chip--green"><span class="lang-en">National First Place</span><span class="lang-zh">全国第一</span></span></span>
 - <span class="date">2022.09</span> <span class="entry">**<span class="lang-en">Scholarship for Scientific and Technological Innovation</span><span class="lang-zh">科技创新奖学金</span>**<a class="link-icon" href="../docs/Scholarship_for_Scientific_and_Technological_Innovation.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 - <span class="date">2022.08</span> <span class="entry">**<span class="lang-en">Certificate of Professional Knowledge Assessment in Mathematical Modeling</span><span class="lang-zh">工业和信息化人才数学建模专业知识测评证书</span>**<a class="link-icon" href="../docs/Mathematical_Modeling.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
@@ -87,3 +91,5 @@ redirect_from:
 - <span class="date">2022.05</span> <span class="entry">**<span class="lang-en">MathorCup College Math Modeling Challenge</span><span class="lang-zh">MathorCup 高校数学建模挑战赛</span>**<a class="link-icon" href="../docs/MathorCup.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a> <span class="chip chip--green"><span class="lang-en">First Prize</span><span class="lang-zh">一等奖</span></span> <span class="chip"><span class="lang-en">Top 5%</span><span class="lang-zh">前 5%</span></span></span>
 - <span class="date">2022.02</span> <span class="entry">**<span class="lang-en">Mathematical Contest in Modeling</span><span class="lang-zh">美国大学生数学建模竞赛</span>**<a class="link-icon" href="../docs/Mathematical_Contest.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a> <span class="chip chip--green"><span class="lang-en">Honorable Mention</span><span class="lang-zh">优秀奖</span></span> <span class="chip"><span class="lang-en">Top 20%</span><span class="lang-zh">前 20%</span></span></span>
 - <span class="date">2021.09</span> <span class="entry">**<span class="lang-en">Scholarship for Community Engagement</span><span class="lang-zh">社会公益奖学金</span>**<a class="link-icon" href="../docs/Scholarship_for_Community_Engagement.pdf" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
+
+</div>
