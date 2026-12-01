@@ -19,7 +19,7 @@ redirect_from:
 ## <span aria-hidden="true">🔥</span> <span class="lang-en">News</span><span class="lang-zh">最新动态</span>
 <div class="news-scroll panel" role="region" aria-label="News / 最新动态" tabindex="0" markdown="1">
 
-- <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the IEEE Transactions on Consumer Electronics.</span><span class="lang-zh">一篇论文被 IEEE Transactions on Consumer Electronics 接收。</span><a class="link-icon" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177220373.33750436/v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
+- <span class="date">2026.12</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the IEEE Transactions on Consumer Electronics.</span><span class="lang-zh">一篇论文被 IEEE Transactions on Consumer Electronics 接收。</span><a class="link-icon" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177220373.33750436/v1" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
 - <span class="date">2026.11</span> <span class="entry"><span aria-hidden="true">📝</span> <span class="lang-en">One paper was accepted by the Journal of Neural Engineering.</span><span class="lang-zh">一篇论文被 Journal of Neural Engineering 接收。</span><a class="link-icon" href="https://github.com/percyance/REALM" aria-label="Code" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://iopscience.iop.org/article/10.1088/1741-2552/aec6de/meta" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></span>
 
