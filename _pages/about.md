@@ -41,6 +41,8 @@ redirect_from:
 
 ## <span aria-hidden="true">📝</span> <span class="lang-en">Publications</span><span class="lang-zh">论文发表</span>
 
+<div class="pub-grid">
+
 <div class="pub-card">
 <p class="pub-title">REALM: Retrospective Encoder Alignment for LFP Modeling</p>
 <p class="pub-authors">Peicheng Wu, Zhenyu Bu, <strong>Runze Ma</strong>, Lin Du</p>
@@ -52,6 +54,9 @@ redirect_from:
 <p class="pub-authors">Peicheng Wu, <strong>Runze Ma</strong>, Teoh Teik Toe</p>
 <p class="pub-links"><span class="chip chip--amber">ICEEM 2023</span><a class="link-icon" href="https://github.com/percyance/BSECNN-code" aria-label="Code repository" title="Code"><i class="fab fa-github" aria-hidden="true"></i></a><a class="link-icon" href="https://ieeexplore.ieee.org/abstract/document/10319517" aria-label="PDF" title="PDF"><i class="fas fa-file-pdf" aria-hidden="true"></i></a></p>
 </div>
+
+</div>
+
 
 <span class='anchor' id='work-experience'></span>
 

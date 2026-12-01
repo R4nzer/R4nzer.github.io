@@ -343,8 +343,8 @@ body { background-color: var(--surface); color: var(--text); }
 .page__content ul > li:has(> .date),
 .page__content ul > li > p:has(> .date) {
   display: grid;
-  grid-template-columns: 4.9em minmax(0, 1fr);
-  column-gap: 0.7em;
+  grid-template-columns: 4.5em minmax(0, 1fr);
+  column-gap: 0.45em;
   align-items: center;
 }
 
@@ -791,8 +791,8 @@ body {
   font-size: 1.45rem;
   line-height: 1.2;
   letter-spacing: -0.01em;
-  margin-top: 2.4rem;
-  margin-bottom: 0.7rem;
+  margin-top: 1.6rem;
+  margin-bottom: 0.55rem;
 }
 
 .page__content h1:first-of-type { margin-top: 0.35rem; }
@@ -823,7 +823,7 @@ body {
 /* logos sit in a wide, short slot: 72x22, contain, so every line starts on x */
 .entry--card img.inline-icon {
   width: 72px;
-  height: 22px;
+  height: 30px;
   object-fit: contain;
   border-radius: 0;
   margin: 0;
@@ -908,3 +908,21 @@ html.js .lang-toggle { display: inline-flex; }
 .lang-toggle:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 
 @media print { .lang-toggle { display: none !important; } }
+
+/* publications: two per row on a wide screen, so a card measures like text
+   instead of stretching across the whole column */
+.pub-grid {
+  display: grid;
+  gap: 0.7em;
+  margin-bottom: 1.2em;
+}
+
+.pub-grid .pub-card {
+  margin-bottom: 0;
+}
+
+@media (min-width: 62em) {
+  .pub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
