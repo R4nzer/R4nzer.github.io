@@ -41,7 +41,7 @@ redirect_from:
 
 <span class='anchor' id='publications'></span>
 
-## <span aria-hidden="true">📝</span> <span class="lang-en">Publications</span><span class="lang-zh">论文发表</span>
+## <span aria-hidden="true">🎓</span> <span class="lang-en">Publications</span><span class="lang-zh">论文发表</span>
 
 <p class="pub-note"><span class="lang-en"><span class="pub-note__mark">*</span> denotes equal contribution. <span class="pub-note__mark">†</span> denotes corresponding author.</span><span class="lang-zh"><span class="pub-note__mark">*</span> 表示共同第一作者；<span class="pub-note__mark">†</span> 表示通讯作者。</span></p>
 
@@ -79,7 +79,7 @@ redirect_from:
 
 <span class='anchor' id='education'></span>
 
-## <span aria-hidden="true">🎓</span> <span class="lang-en">Education</span><span class="lang-zh">教育经历</span>
+## <span aria-hidden="true">🏛️</span> <span class="lang-en">Education</span><span class="lang-zh">教育经历</span>
 
 - <span class="entry entry--card"><img class="inline-icon" src="images/monash.png?v=2" alt="" width="67" height="73" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__org"><span class="lang-en">Monash University Malaysia</span><span class="lang-zh">莫纳什大学马来西亚分校</span></span><span class="entry__sub"><span class="lang-en">Master of Artificial Intelligence</span><span class="lang-zh">人工智能硕士</span></span></span> <span class="date-row"><span class="date">2024.07-2026.10</span></span></span>
 - <span class="entry entry--card"><img class="inline-icon" src="images/hust.png" alt="" width="80" height="62" loading="lazy" decoding="async" /> <span class="entry__text"><span class="entry__org"><span class="lang-en">Huazhong University of Science and Technology</span><span class="lang-zh">华中科技大学</span></span><span class="entry__sub"><span class="lang-en">B.Eng. in Automation</span><span class="lang-zh">自动化工学学士</span></span></span> <span class="date-row"><span class="date">2020.09-2024.06</span></span></span>
