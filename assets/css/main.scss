@@ -863,6 +863,19 @@ body {
 
 .author__urls li a:hover { color: var(--text); background-color: var(--surface-2); }
 
+/* the location row has no link inside, so give it the same box as the link
+   rows: same type size, padding, left overhang and bottom rhythm, which keeps
+   its mark on the same baseline as the ones below */
+.author__urls li.author__urls__plain {
+  padding: 0.2em 0.55em;
+  margin-left: -0.55em;
+  margin-bottom: 5px;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+
 /* --------------------------------------------------------------------------
    Language toggle
    -------------------------------------------------------------------------- */
