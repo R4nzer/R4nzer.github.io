@@ -86,17 +86,10 @@
 
 }
 
-$scroll_offset : 2em;
-h1:before, h2:before, .anchor:before { 
-    content: ''; 
-    display: block; 
-    position: relative; 
-    width: 0; 
-    height: $scroll_offset; 
-    margin-top: -$scroll_offset;
-}
-
-/* modern anchor offset for sticky masthead */
+/* Anchor offset for the sticky masthead. Only scroll-margin-top is used: the
+   old ::before spacer collapsed its own negative margin into the heading's top
+   margin, so every heading sat a few dozen pixels above the end of the block
+   before it and swallowed clicks on the last row of the scrollable news panel. */
 h1, h2, .anchor {
     scroll-margin-top: 4.5em;
 }
