@@ -602,8 +602,11 @@ body { background-color: var(--surface); color: var(--text); }
   gap: 0.35em;
 }
 
+/* extra breathing space between the role and the organisation; the flex gap
+   still separates the organisation from its link mark */
 .entry--card .entry__role {
   color: var(--text);
+  margin-right: 0.35em;
 }
 
 .entry--card .entry__org {
