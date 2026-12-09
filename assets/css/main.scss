@@ -948,6 +948,12 @@ html.js .lang-toggle { display: inline-flex; }
   height: 1.6em;
 }
 
+/* The mark box is wider than the glyph, so two marks in a row read as a gap
+   twice the size of the chip-to-mark one. Pull a pair back together. */
+.pub-card .pub-links a.link-icon + a.link-icon {
+  margin-left: -0.4em;
+}
+
 /* the borrowed paragraph rhythm added a bottom margin to every card line */
 .pub-card p { margin-bottom: 0; }
 
