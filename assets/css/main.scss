@@ -466,6 +466,21 @@ body { background-color: var(--surface); color: var(--text); }
   border-radius: 3px;
 }
 
+/* the marks are single glyphs on a line: a hover that is a few pixels off the
+   glyph should still land on the link, so each one carries an invisible box
+   that is larger than its own. It does not take part in layout. */
+.news-scroll a.link-icon,
+.page__content .entry a.link-icon {
+  position: relative;
+}
+
+.news-scroll a.link-icon::after,
+.page__content .entry a.link-icon::after {
+  content: "";
+  position: absolute;
+  inset: -5px -7px;
+}
+
 .pub-card,
 .entry--card {
   border: 1px solid var(--card-border);
