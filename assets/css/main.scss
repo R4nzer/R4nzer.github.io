@@ -376,8 +376,6 @@ body { background-color: var(--surface); color: var(--text); }
 
   .entry--card .entry__line > .entry__org { order: 1; }
 
-  .entry--card .entry__dot { display: none; }
-
   .entry--card .entry__role {
     order: 2;
     flex-basis: 100%;
@@ -606,10 +604,6 @@ body { background-color: var(--surface); color: var(--text); }
 
 .entry--card .entry__role {
   color: var(--text);
-}
-
-.entry--card .entry__dot {
-  color: var(--text-muted);
 }
 
 .entry--card .entry__org {
